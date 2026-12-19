@@ -15,6 +15,7 @@
 local.properties
 *.pk8
 *.jks
+!TeYun-Key.jks
 !test-signing.jks
 *.keystore
 *.p12
